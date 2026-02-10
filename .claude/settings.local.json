@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(python3:*)",
+      "Bash(py:*)",
+      "Bash(dir \"C:\\\\Users\\\\firep\\\\Documents\\\\New World\\\\VolumeGraphicSimulation\\\\myApproachV2\" /s)",
+      "Bash(python:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(dir:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

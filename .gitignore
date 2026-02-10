@@ -1,0 +1,25 @@
+# Large binary data
+*.raw
+*.stl
+*.pth
+*.npy
+*.npz
+*.ply
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated outputs
+*.png
+*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
